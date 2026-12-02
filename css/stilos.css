@@ -108,6 +108,14 @@ nav a:hover { /* Efecto hover visible: rellena el botón en rojo, texto blanco y
     color: white;
 }
 
+.caja-roja { /* Transición suave de opacidad para el desvanecimiento */
+    transition: opacity 0.6s ease;
+}
+
+.caja-roja:hover { /* Desaparece de forma gradual al pasar el ratón por encima */
+    opacity: 0;
+}
+
 .contenido { /* Cuerpo interior con flex: 1 para empujar siempre .pie-caja al fondo */
     padding: 15px;
     flex: 1;
