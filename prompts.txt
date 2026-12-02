@@ -1,5 +1,6 @@
 PROMPTS UTILIZADOS — CARNAVAL DE CÁDIZ (2º SMR - APLICACIONES WEB)
 Alumno: Roberto Eduardo Muñoz Juarez
+IA utilizada: Gemini (https://gemini.google.com/?hl=es)
 
 --- PROMPT 1 (Pulir esqueleto HTML5 - index.html) ---
 
