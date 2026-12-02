@@ -1,0 +1,206 @@
+PROMPTS UTILIZADOS — CARNAVAL DE CÁDIZ (2º SMR - APLICACIONES WEB)
+Alumno: Roberto Eduardo Muñoz Juarez
+
+--- PROMPT 1 (Pulir esqueleto HTML5 - index.html) ---
+
+Hola, estoy haciendo una página web en HTML5 y CSS3 sobre el Carnaval de Cádiz para Aplicaciones Web (2º SMR) y ya tengo montado este esqueleto básico de index.html:
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carnaval de Cádiz — Roberto Eduardo Muñoz Juarez</title>
+    <link rel="stylesheet" href="css/stilos.css">
+</head>
+<body>
+    <header>
+        <h1>Examen AW — Roberto Eduardo Muñoz Juarez</h1>
+    </header>
+
+    <div class="contenedor">
+        <nav>
+            <h2>Enlaces</h2>
+            <ul>
+                <li><a href="https://www.cadizturismo.com/eventos/carnaval-de-cadiz" target="_blank">Carnaval Cádiz</a></li>
+                <li><a href="https://www.google.com" target="_blank">Google</a></li>
+                <li><a href="https://drive.google.com/drive/folders/1xRtA7qGKnrbuWGfvdyY8kxQELAWTRjR8?usp=sharing" target="_blank">Mi Google Drive</a></li>
+                <li><a href="https://eduardomejor.github.io/appweb/" target="_blank">Portafolio</a></li>
+                <li><a href="agrupaciones.html" class="amarillo">Agrupaciones (2ª web)</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <section class="caja">
+                <h2>Caja Izquierda</h2>
+                <div class="contenido">
+                    <!-- Aquí quiero dos párrafos sobre el origen del siglo XVI, Venecia y el COAC -->
+                </div>
+                <div class="pie-caja">Historia y tradición</div>
+            </section>
+
+            <section class="caja">
+                <h2>Caja Centro</h2>
+                <div class="contenido">
+                    <img src="img/granteatrofalla.jpg" alt="Fachada del Gran Teatro Falla de Cádiz">
+                </div>
+                <div class="pie-caja">Gran Teatro Falla (Cádiz)</div>
+            </section>
+
+            <section class="caja">
+                <h2>Tablas</h2>
+                <div class="contenido">
+                    <table>
+                        <tr>
+                            <th>Lun</th><th>Mar</th><th>Mié</th><th>Jue</th><th>Vie</th>
+                        </tr>
+                        <tr>
+                            <td>Coros</td><td>Comp.</td><td>Chirig.</td><td>Cuart.</td><td>Final</td>
+                        </tr>
+                        <tr>
+                            <td>20:00</td><td>20:30</td><td>20:30</td><td>21:00</td><td>22:00</td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="pie-caja">Pie de la tabla</div>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        Carnaval de Cádiz — 2º SMR Aplicaciones Web | Roberto Eduardo Muñoz Juarez
+    </footer>
+</body>
+</html>
+
+¿Me ayudas a pulirlo manteniendo exactamente esa estructura y clases (dejando los enlaces solo con target="_blank", sin rel="noopener")? En concreto necesito:
+1. Completar los dos párrafos de la caja 1 (origen en el siglo XVI con influencia veneciana, Fiesta de Interés Turístico Internacional y coplas del COAC usando <strong> y <em>).
+2. Organizar bien la tabla con <thead>, <tbody> y añadir una 4ª fila en <tfoot> con colspan="5" que ponga: "Horarios oficiales del COAC — Gran Teatro Falla". Pon class="destacada" en las celdas de la primera columna (Lun, Coros y 20:00).
+3. Comentar cada sección y etiqueta clave del HTML (head, header, contenedor, nav, main, cada caja, pies de caja, tabla, colspan="5" y footer) poniendo un comentario breve en la misma línea al lado de cada elemento.
+
+--- PROMPT 2 (Pulir y optimizar esqueleto CSS3 - css/stilos.css) ---
+
+Gracias, el HTML queda perfecto así. Ahora tengo este esqueleto inicial de css/stilos.css (con fondo negro, cabecera y pie rojos con letras blancas) y quiero que me ayudes a pulirlo y dejarlo más corto y óptimo:
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Verdana, sans-serif;
+    background: #000;
+    color: white;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #b30000;
+    color: white;
+    text-align: center;
+    padding: 14px;
+}
+
+.contenedor {
+    display: flex;
+    gap: 15px;
+}
+
+nav {
+    width: 210px;
+    background: #000;
+    padding: 10px;
+}
+
+main {
+    display: flex;
+    flex: 1;
+    gap: 15px;
+}
+
+.caja {
+    flex: 1;
+    background: #000000;
+    border: 2px solid #ffffff;
+    border-radius: 8px;
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    color: white;
+    padding: 14px;
+}
+
+Ayúdame a terminarlo y optimizarlo haciendo estos ajustes (manteniendo CSS sencillo de clase):
+1. Agrupa selectores con propiedades repetidas (header, footer y .contenedor, main) para que quede corto y limpio, sin max-width en .contenedor para que en pantalla completa nav quede pegado a la izquierda y las tres cajas ocupen todo el resto; añade padding: 75px 15px 65px al body (y h1 de 20px en header) para que las barras fijas no tapen nada.
+2. Pon un degradado lineal rojo en footer: linear-gradient(to right, #7a0000, #e60000) con font-size: 14px y negrita.
+3. En nav mantén el fondo negro (#000) igual que la página, añade flex-shrink: 0 y text-align: center, pon el título h2 en rojo (#ff3333), quita viñetas a la lista y pon los enlaces redondeados (border-radius: 20px) con texto rojo (#ff3333) salvo la clase .amarillo (texto y borde 2px solid en #ffd700 para Agrupaciones), con :hover visible que rellene el botón (fondo #b30000, texto blanco y text-decoration: underline).
+4. En .caja mantén fondo #000000 con borde 2px solid #ffffff, usa Flexbox en columna y overflow: hidden para que .pie-caja (fondo blanco #ffffff, texto negro rgb(0, 0, 0) centrado y borde superior #555) quede siempre abajo; estiliza .caja h2 (fondo #000000, borde inferior 1px solid #ffffff, 16px), .caja-roja y .caja-roja h2 (fondo #b30000 y texto blanco para la caja central de agrupaciones.html) y .contenido (padding 15px, flex: 1, font-size 14px, line-height 1.5).
+5. Ajusta .caja img con width: 100%, height: 210px, object-fit: cover, centrada y con border-radius: 6px para que no se deforme.
+6. Estiliza la tabla (width 100%, border-collapse: collapse, bordes #666): los días en thead th con fondo azul (#1e5aa8) y texto blanco, th.destacada en azul oscuro (#0d3570), y agrupa td.destacada, tfoot td con fondo amarillo suave (#fff5cc), texto rojo (#b30000) y negrita (dejando el resto de celdas como 20:30 a 22:00 con el fondo oscuro normal).
+7. Añade un @media (max-width: 800px) que apile .contenedor, main en columna y ponga nav al 100%.
+8. Comenta todas las reglas del CSS explicando para qué sirve cada bloque y propiedad clave (box-sizing, position: fixed, linear-gradient, Flexbox, flex-shrink, :hover, overflow: hidden, object-fit, border-collapse y @media), poniendo cada comentario breve al lado en la misma línea del selector.
+
+--- PROMPT 3 (Pulir esqueleto de la 2ª página - agrupaciones.html) ---
+
+Para que funcione el enlace "Agrupaciones (2ª web)" he creado este esqueleto de agrupaciones.html reutilizando css/stilos.css, el mismo header y el mismo footer:
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrupaciones — Carnaval de Cádiz</title>
+    <link rel="stylesheet" href="css/stilos.css">
+</head>
+<body>
+    <header>
+        <h1>Examen AW — Roberto Eduardo Muñoz Juarez</h1>
+    </header>
+
+    <div class="contenedor">
+        <nav>
+            <h2>Enlaces</h2>
+            <ul>
+                <li><a href="index.html" class="amarillo">Volver al inicio</a></li>
+                <li><a href="https://www.cadizturismo.com/eventos/carnaval-de-cadiz" target="_blank">Carnaval Cádiz</a></li>
+                <li><a href="https://www.google.com" target="_blank">Google</a></li>
+                <li><a href="https://drive.google.com/drive/folders/1xRtA7qGKnrbuWGfvdyY8kxQELAWTRjR8?usp=sharing" target="_blank">Mi Google Drive</a></li>
+                <li><a href="https://eduardomejor.github.io/appweb/" target="_blank">Portafolio</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <section class="caja">
+                <h2>Chirigotas</h2>
+                <div class="contenido"></div>
+                <div class="pie-caja">Humor e ironía</div>
+            </section>
+            <section class="caja caja-roja">
+                <h2>Comparsas</h2>
+                <div class="contenido"></div>
+                <div class="pie-caja">Crítica y poesía</div>
+            </section>
+            <section class="caja">
+                <h2>Coros y Cuartetos</h2>
+                <div class="contenido"></div>
+                <div class="pie-caja">Tango y parodia</div>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        Carnaval de Cádiz — 2º SMR Aplicaciones Web | Roberto Eduardo Muñoz Juarez
+    </footer>
+</body>
+</html>
+
+¿Me ayudas a completar dos párrafos cortos dentro de cada caja explicando en qué consiste cada agrupación y a comentar cada sección del HTML con comentarios breves en la misma línea al lado de cada etiqueta (manteniendo los enlaces solo con target="_blank", sin rel="noopener")?

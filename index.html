@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head> <!-- Metadatos de la página y enlace a la hoja de estilos externa -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carnaval de Cádiz — Roberto Eduardo Muñoz Juarez</title>
+    <link rel="stylesheet" href="css/stilos.css">
+</head>
+<body>
+
+    <header> <!-- Cabecera fija superior con el nombre del alumno -->
+        <h1>Examen AW — Roberto Eduardo Muñoz Juarez</h1>
+    </header>
+
+    <div class="contenedor"> <!-- Contenedor Flexbox que reparte el menú izquierdo y las tres cajas -->
+
+        <nav> <!-- Menú lateral de navegación con enlaces externos, Google Drive, Portafolio y 2ª página -->
+            <h2>Enlaces</h2>
+            <ul>
+                <li><a href="https://www.cadizturismo.com/eventos/carnaval-de-cadiz" target="_blank">Carnaval Cádiz</a></li>
+                <li><a href="https://www.google.com" target="_blank">Google</a></li>
+                <li><a href="https://drive.google.com/drive/folders/1xRtA7qGKnrbuWGfvdyY8kxQELAWTRjR8?usp=sharing" target="_blank">Mi Google Drive</a></li>
+                <li><a href="https://eduardomejor.github.io/appweb/" target="_blank">Portafolio</a></li>
+                <li><a href="agrupaciones.html" class="amarillo">Agrupaciones (2ª web)</a></li>
+            </ul>
+        </nav>
+
+        <main> <!-- Zona central con tres contenedores alineados horizontalmente -->
+
+            <section class="caja"> <!-- Caja 1: texto informativo sobre la historia del Carnaval -->
+                <h2>Caja Izquierda</h2>
+                <div class="contenido">
+                    <p>
+                        El <strong>Carnaval de Cádiz</strong> tiene su origen en el siglo XVI, cuando el
+                        comercio marítimo con Venecia trajo a la ciudad la costumbre de las máscaras,
+                        los disfraces y la música en la calle.
+                    </p>
+                    <p>
+                        Declarado <em>Fiesta de Interés Turístico Internacional</em>, destaca por el
+                        humor, la ironía y la crítica social de sus coplas tanto en la calle como en
+                        el Concurso Oficial de Agrupaciones (COAC).
+                    </p>
+                </div>
+                <div class="pie-caja">Historia y tradición</div> <!-- Pie propio de la caja 1 -->
+            </section>
+
+            <section class="caja"> <!-- Caja 2: imagen centrada del Gran Teatro Falla sin deformarse -->
+                <h2>Caja Centro</h2>
+                <div class="contenido">
+                    <img src="img/granteatrofalla.jpg" alt="Fachada del Gran Teatro Falla de Cádiz">
+                </div>
+                <div class="pie-caja">Gran Teatro Falla (Cádiz)</div> <!-- Pie propio de la caja 2 -->
+            </section>
+
+            <section class="caja"> <!-- Caja 3: tabla de 5 columnas con 1ª columna destacada y 4ª fila combinada -->
+                <h2>Tablas</h2>
+                <div class="contenido">
+                    <table>
+                        <thead> <!-- Fila 1: cabecera con los días de lunes a viernes -->
+                            <tr>
+                                <th class="destacada">Lun</th>
+                                <th>Mar</th>
+                                <th>Mié</th>
+                                <th>Jue</th>
+                                <th>Vie</th>
+                            </tr>
+                        </thead>
+                        <tbody> <!-- Filas 2 y 3: modalidades y horarios del concurso -->
+                            <tr>
+                                <td class="destacada">Coros</td>
+                                <td>Comp.</td>
+                                <td>Chirig.</td>
+                                <td>Cuart.</td>
+                                <td>Final</td>
+                            </tr>
+                            <tr>
+                                <td class="destacada">20:00</td>
+                                <td>20:30</td>
+                                <td>20:30</td>
+                                <td>21:00</td>
+                                <td>22:00</td>
+                            </tr>
+                        </tbody>
+                        <tfoot> <!-- Fila 4: pie de tabla combinado y centrado -->
+                            <tr>
+                                <td colspan="5">Horarios oficiales del COAC — Gran Teatro Falla</td> <!-- colspan="5" une las 5 columnas en una sola celda -->
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+                <div class="pie-caja">Pie de la tabla</div> <!-- Pie propio de la caja 3 -->
+            </section>
+
+        </main>
+    </div>
+
+    <footer> <!-- Pie de página fijo inferior con degradado lineal CSS -->
+        Carnaval de Cádiz — 2º SMR Aplicaciones Web | Roberto Eduardo Muñoz Juarez
+    </footer>
+
+</body>
+</html>
