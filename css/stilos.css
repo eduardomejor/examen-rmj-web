@@ -85,6 +85,11 @@ nav a:hover { /* Efecto hover visible: rellena el botón en rojo, texto blanco y
     text-decoration: underline;
 }
 
+nav a.amarillo:hover { /* Rellena el botón amarillo con fondo amarillo y texto negro al pasar el ratón */
+    background: #ffd700;
+    color: black;
+}
+
 .caja { /* Contenedor de cada columna en Flexbox vertical con borde blanco y esquinas recortadas */
     flex: 1;
     display: flex;
